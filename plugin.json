@@ -1,0 +1,17 @@
+{
+  "name": "vn-chung-thuc-sao-y-dien-tu",
+  "displayName": "Thủ tục Chứng thực Bản sao Điện tử từ Bản chính và Công chứng Giao dịch Hợp đồng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/vn-chung-thuc-sao-y-dien-tu",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thủ tục Chứng thực Bản sao Điện tử từ Bản chính và Công chứng Giao dịch Hợp đồng - quy trình chứng thực bản sao điện tử từ bản chính trên Cổng Dịch vụ | AI Skill Hành chính NĐ 30/2020",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill vn-chung-thuc-sao-y-dien-tu cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho vn-chung-thuc-sao-y-dien-tu"
+  ]
+}
